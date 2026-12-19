@@ -22,6 +22,9 @@ cask "dandown" do
     system_command "/usr/bin/xattr",
                    args: ["-cr", "#{appdir}/danDown (Beta).app"],
                    sudo: false
+    system_command "/usr/bin/codesign",
+                   args: ["--force", "--deep", "--sign", "-", "#{appdir}/danDown (Beta).app"],
+                   sudo: false
   end
 
   zap trash: [
