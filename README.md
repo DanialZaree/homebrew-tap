@@ -5,7 +5,7 @@ Official Homebrew tap for [danDown](https://dandown.tech) — fast, crash-resist
 ## Install on macOS (Apple Silicon & Intel)
 
 ```bash
-brew install --cask --no-quarantine danialzaree/tap/dandown
+brew install --cask danialzaree/tap/dandown
 ```
 
 ## Upgrade
