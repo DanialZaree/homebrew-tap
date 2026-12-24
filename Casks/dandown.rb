@@ -1,9 +1,9 @@
 cask "dandown" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.1"
-  sha256 arm:   "bf5b80d59241f1e3dbfceff40e38c77bd1508f12e7db59586d0e75c1353cca1f",
-         intel: "cd481d54acedac047ffbbbcafa8d2f326c62b8a5a13ed6a2544f1399dec52e78"
+  version "0.6.2"
+  sha256 arm:   "1645ffb6d07f03b7ef327f4b8535ef591b8deeae841a4df1b5e3ae9ea390b163",
+         intel: "ed741a3c98fac970f0422bd9ef9b0062a994039e83064cefefc6994c3baba25c"
 
   url "https://github.com/DanialZaree/danDown/releases/download/v#{version}/danDown.Beta._#{version}_#{arch}.dmg",
       verified: "github.com/DanialZaree/danDown/"
